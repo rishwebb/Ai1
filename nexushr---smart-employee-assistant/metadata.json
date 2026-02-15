@@ -1,0 +1,5 @@
+{
+  "name": "NexusHR - Smart Employee Assistant",
+  "description": "A professional, high-performance HR chatbot powered by Gemini 3.0, designed to answer internal employee questions using a private knowledge base.",
+  "requestFramePermissions": []
+}
